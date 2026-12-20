@@ -17,7 +17,7 @@ A responsive, editable portfolio website inspired by the supplied dark developer
 
 ## Make it yours before publishing
 
-1. In `index.html`, replace `bilal_builds` / `bilal` with the exact public brand name you want.
+1. In `index.html`, replace `Syed Bilaluddin | Python Developer` / `bilal` with the exact public brand name you want.
 2. Replace `YOUR_EMAIL@example.com` with your real contact email.
 3. In `projects.js`, add your real GitHub repository URLs to each `githubUrl` field. Add a live demo URL only when one exists.
 4. Update project descriptions to match what each repository actually does. Do not label a project as complete until it is ready to show.
