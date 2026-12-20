@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Python API integration, automation, and data-cleaning projects by Bilal." />
+  <title>Syed Bilaluddin | Python API & Data Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Bilal home"><span class="brand-mark">b.</span><span>Syed-Bilaluddin<span class="muted"> | Python Developer</span></span></a>
+      <nav class="nav" id="nav">
+        <a href="#services">Services</a><a href="#work">Projects</a><a href="#about">About</a><a href="#process">Process</a>
+      </nav>
+      <a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="pulse"></span> PYTHON DEVELOPER · AVAILABLE FOR PROJECTS</div>
+          <h1>I build Python solutions that <span>connect APIs</span> and make data work for you.</h1>
+          <p class="hero-lede">I help businesses connect services, automate repetitive tasks, and turn messy spreadsheets into clean, dependable data.</p>
+          <p class="skill-line">Python <i>·</i> REST API Integration <i>·</i> Automation <i>·</i> CSV / Excel Cleaning</p>
+          <div class="hero-actions"><a class="button primary" href="#contact">Start a project <span>↗</span></a><a class="button secondary" href="#work">Explore my work</a></div>
+          <div class="hero-note"><span class="note-line"></span> Practical tools. Clear results. Maintainable code.</div>
+        </div>
+        <div class="terminal-wrap">
+          <div class="terminal-glow"></div>
+          <div class="terminal">
+            <div class="terminal-bar"><div class="window-dots"><b></b><b></b><b></b></div><span>api_workflow.py</span><span class="terminal-status">● running</span></div>
+            <div class="terminal-code"><div><span class="code-purple">import</span> requests</div><br>
+              <div><span class="code-purple">def</span> <span class="code-blue">get_currency_rate</span>(base, target):</div>
+              <div class="indent">response = requests.get(</div>
+              <div class="indent2"><span class="code-green">"https://api.example.com/rates"</span>,</div>
+              <div class="indent2">params={<span class="code-green">"base"</span>: base}</div>
+              <div class="indent">)</div>
+              <div class="indent">response.raise_for_status()</div>
+              <div class="indent"><span class="code-purple">return</span> response.json()</div><br>
+              <div class="code-muted"># transform, validate, deliver</div>
+              <div class="output"><span>✓</span> API response received</div>
+              <div class="output"><span>✓</span> Data processed successfully</div>
+              <div class="output"><span>✓</span> Workflow complete <b>100%</b></div>
+            </div>
+          </div>
+          <div class="float-chip chip-one"><span class="chip-icon">⌘</span><span><b>API connected</b><small>Reliable data flow</small></span></div>
+          <div class="float-chip chip-two"><span class="chip-icon green">✓</span><span><b>Data cleaned</b><small>Ready to use</small></span></div>
+        </div>
+      </section>
+
+      <section class="section services-section" id="services">
+        <div class="section-heading"><div><div class="eyebrow blue-eyebrow">WHAT I DO</div><h2>Useful solutions for everyday business problems.</h2><p>Focused Python development for connecting tools, reducing manual work, and improving data quality.</p></div><span class="section-index">01 / SERVICES</span></div>
+        <div class="service-grid">
+          <article class="service-card"><div class="service-icon">↗</div><h3>REST API Integration</h3><p>Connect your application or workflow to third-party APIs and retrieve useful information.</p><span>API requests · JSON · authentication</span></article>
+          <article class="service-card"><div class="service-icon">⌘</div><h3>Python Automation</h3><p>Replace repetitive manual steps with small scripts and dependable automated workflows.</p><span>Task automation · scripting · reports</span></article>
+          <article class="service-card"><div class="service-icon">▤</div><h3>CSV & Excel Cleaning</h3><p>Clean inconsistent spreadsheets, handle missing values, remove duplicates, and validate records.</p><span>CSV · Excel · data validation</span></article>
+          <article class="service-card"><div class="service-icon">⌕</div><h3>Data Extraction</h3><p>Collect information from APIs and structured sources, then organize it for practical use.</p><span>Data fetching · transformation</span></article>
+          <article class="service-card"><div class="service-icon">⚙</div><h3>API Debugging</h3><p>Investigate request failures, response issues, and common integration problems.</p><span>Debugging · status codes · errors</span></article>
+          <article class="service-card"><div class="service-icon">✳</div><h3>Custom Python Scripts</h3><p>Build focused utilities around a clearly defined task, from data checks to file processing.</p><span>Small tools · custom logic</span></article>
+        </div>
+      </section>
+
+      <section class="section work-section" id="work">
+        <div class="section-heading"><div><div class="eyebrow blue-eyebrow">SELECTED WORK</div><h2>Projects built to solve real tasks.</h2><p>Explore my API integration work and data-cleaning examples. Each project demonstrates a practical use of Python.</p></div><span class="section-index">02 / PORTFOLIO</span></div>
+        <div class="project-toolbar"><div class="project-tabs" role="tablist" aria-label="Project categories"><button class="tab active" data-filter="api" role="tab" aria-selected="true">API & Automation <span>4</span></button><button class="tab" data-filter="data" role="tab" aria-selected="false">Data Cleaning <span>1</span></button><button class="tab" data-filter="all" role="tab" aria-selected="false">All projects</button></div><div class="edit-hint">EDIT PROJECTS IN <code>projects.js</code></div></div>
+        <div class="project-grid" id="projectGrid" aria-live="polite"></div>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="about-panel"><div class="about-left"><div class="eyebrow blue-eyebrow">A LITTLE ABOUT ME</div><h2>Python developer focused on practical problem-solving.</h2></div><div class="about-right"><p>I'm a Software Engineering student building practical experience in Python development, REST APIs, automation, and data processing.</p><p>My approach is straightforward: understand the task, build a focused solution, handle edge cases, and make the result easy to use.</p><div class="tech-stack"><span>Python</span><span>Requests</span><span>REST APIs</span><span>JSON</span><span>CSV</span><span>Git & GitHub</span></div></div></div>
+      </section>
+
+      <section class="section process-section" id="process">
+        <div class="section-heading"><div><div class="eyebrow blue-eyebrow">HOW I WORK</div><h2>Clear steps. No unnecessary complexity.</h2></div><span class="section-index">03 / PROCESS</span></div>
+        <div class="process-grid"><div class="process-step"><b>01</b><h3>Understand</h3><p>We define the problem, expected result, and any tools or data involved.</p></div><div class="process-step"><b>02</b><h3>Build</h3><p>I develop the solution in manageable steps and keep the code understandable.</p></div><div class="process-step"><b>03</b><h3>Test</h3><p>I check normal cases, edge cases, and errors so the result is dependable.</p></div><div class="process-step"><b>04</b><h3>Deliver</h3><p>You receive the working files and a clear explanation of how to use them.</p></div></div>
+      </section>
+
+      <section class="section contact-section" id="contact"><div class="contact-card"><div class="eyebrow">HAVE A TASK IN MIND?</div><h2>Let's make your workflow simpler.</h2><p>Tell me what you're trying to connect, automate, or clean. We can define a practical first step.</p><a class="button primary" href="mailto:sbilaluddin364@gmail.com?subject=Python%20project%20inquiry">Contact me <span>↗</span></a></div></section>
+    </main>
+    <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">b.</span><span>Syed Bilaluddin<span class="muted"> | Python Developer</span></span></a><span>Built with Python-minded simplicity. © <span id="year"></span></span><a href="#home">Back to top ↑</a></footer>
+  </div>
+  <script src="projects.js"></script><script src="script.js"></script>
+</body>
+</html>
