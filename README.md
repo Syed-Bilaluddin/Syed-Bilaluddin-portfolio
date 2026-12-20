@@ -1,4 +1,4 @@
-# Bilal — Python API & Data Portfolio
+# Syed Bilaluddin  — Python API & Data Portfolio
 
 A responsive, editable portfolio website inspired by the supplied dark developer-portfolio reference.
 
